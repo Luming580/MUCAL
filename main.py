@@ -1,7 +1,8 @@
 import random
-from model import Model
-from config import parse_args
-from script.prepare_data import *
+from model.model import Model
+from configs.config import parse_args
+import numpy as np
+import torch
 import os
 os.environ['KMP_DUPLICATE_LIB_OK'] = 'True'
 
@@ -9,7 +10,7 @@ if __name__ == '__main__':
     args = parse_args()
     print(args)
     # 设置随机种子
-    for seed in [42]:
+    for seed in [42,43,44]:
         args.random_seed = seed
         args.np_random_seed = seed
 
