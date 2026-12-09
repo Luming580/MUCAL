@@ -1,0 +1,14 @@
+matplotlib==3.9.2
+models==0.9.3
+networkx==3.2.1
+nltk==3.9.1
+numpy==2.0.2
+pillow==11.3.0
+sampler==0.2.0
+scikit-learn==1.6.1
+scipy==1.13.1
+torch==2.7.1+cu118
+torchmetrics==1.8.2
+torchvision==0.22.1+cu118
+tqdm==4.67.1
+transformers==4.57.6
